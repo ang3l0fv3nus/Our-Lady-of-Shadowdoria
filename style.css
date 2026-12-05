@@ -244,7 +244,7 @@ main {
 }
 
 .portrait img {
-    width: 220px;
+    width: 300px;
     height: auto;
 
     object-fit: contain;
