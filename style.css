@@ -336,3 +336,30 @@ footer p + p {
         padding: 35px 20px;
     }
 }
+/* IMPORTED FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IM+Fell+English&display=swap');
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111010;
+    color: #d6d0c8;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* SELECTION */
+::selection {
+    background: #77706a;
+    color: #ffffff;
+}
+
+/* LINKS */
+a {
+    color: inherit;
+    text-decoration: none;
+}
