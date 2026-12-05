@@ -508,3 +508,40 @@ footer p + p {
         padding: 45px 20px;
     }
 }
+/* ==========================================
+   14. VICTORIAN LACE DECORATION
+========================================== */
+
+.hero,
+.content-section {
+    border: 1px solid #5d2a5e;
+    position: relative;
+}
+
+/* Lace-like upper edging */
+
+.hero::before,
+.content-section::before {
+    content: "❦  ✧  ❦  ✧  ❦  ✧  ❦";
+
+    display: block;
+    width: 100%;
+
+    color: #815783;
+    text-align: center;
+
+    font-size: 25px;
+    letter-spacing: 12px;
+
+    padding: 10px 0;
+
+    background:
+        radial-gradient(
+            circle at 50% 100%,
+            #5d2a5e 0 2px,
+            transparent 3px
+        );
+
+    background-size: 14px 9px;
+    background-repeat: repeat-x;
+}
