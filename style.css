@@ -59,8 +59,7 @@ body::before {
 
     background-repeat: repeat-y, repeat-y;
     background-position: left top, right top;
-    background-size: 100px auto, 100px auto;
-
+    background-size: 220px auto, 220px auto;
     pointer-events: none;
     z-index: 100;
 }
