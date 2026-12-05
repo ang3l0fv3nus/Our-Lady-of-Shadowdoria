@@ -51,16 +51,15 @@ body {
 body::before {
     content: "";
     position: fixed;
-    inset: 8px;
+    inset: 0;
 
-    border: 1px solid var(--plum);
-    outline: 1px solid #40313f;
-    outline-offset: 5px;
+    background-image: url("LaceBoard.webp");
+    background-repeat: repeat;
+    background-size: 180px auto;
 
     pointer-events: none;
     z-index: 100;
 }
-
 
 /* ==========================================
    03. SIDEBAR NAVIGATION
