@@ -19,7 +19,6 @@
     --ivory: #e8e0d8;
     --silver: #999096;
     --muted: #aaa0a8;
-    --lace: #080608;
 }
 
 * {
@@ -34,10 +33,8 @@ html {
 
 body {
     background-color: var(--black);
-
     background-image:
         radial-gradient(#302530 0.6px, transparent 0.6px);
-
     background-size: 7px 7px;
 
     color: var(--ivory);
@@ -53,7 +50,6 @@ body {
 
 body::before {
     content: "";
-
     position: fixed;
     inset: 8px;
 
@@ -167,7 +163,7 @@ main {
 ========================================== */
 
 .hero {
-    min-height: 700px;
+    min-height: 650px;
 
     background:
         radial-gradient(
@@ -183,16 +179,49 @@ main {
     outline-offset: -9px;
 
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
 
     text-align: center;
 
-    padding: 65px 25px;
+    padding: 55px 25px;
 
     position: relative;
     overflow: hidden;
+}
+
+/* ORNAMENTAL TOP */
+
+.hero::before {
+    content: "❦  ✧  ❦";
+
+    position: absolute;
+    top: 22px;
+
+    left: 0;
+    right: 0;
+
+    color: var(--plum-light);
+
+    font-size: 27px;
+    letter-spacing: 12px;
+}
+
+/* ORNAMENTAL BOTTOM */
+
+.hero::after {
+    content: "✧  ❧  ✧";
+
+    position: absolute;
+    bottom: 20px;
+
+    left: 0;
+    right: 0;
+
+    color: var(--plum-light);
+
+    font-size: 25px;
+    letter-spacing: 12px;
 }
 
 .hero-content {
@@ -212,14 +241,10 @@ main {
     justify-content: center;
 
     margin-bottom: 30px;
-
-    position: relative;
-    z-index: 1;
 }
 
 .portrait img {
     width: 400px;
-    max-width: 100%;
     height: auto;
 
     object-fit: contain;
@@ -327,7 +352,7 @@ main {
 
     margin-top: 28px;
 
-    padding: 85px 40px;
+    padding: 65px 40px;
 
     border: 1px solid #604360;
 
@@ -341,91 +366,32 @@ main {
     position: relative;
 }
 
+/* SECTION ORNAMENTS */
 
-/* ==========================================
-   11. VICTORIAN LACE
-========================================== */
-
-/* Shared lace edging */
-
-.hero::before,
-.hero::after,
-.content-section::before,
-.content-section::after {
-    content: "";
-
-    position: absolute;
-
-    left: 12px;
-    right: 12px;
-
-    height: 34px;
-
-    background-color: transparent;
-
-    background-image:
-        radial-gradient(
-            circle at 10px 100%,
-            transparent 0 6px,
-            var(--lace) 6.5px 8px,
-            transparent 8.5px
-        ),
-        radial-gradient(
-            circle at 10px 0%,
-            var(--lace) 0 4px,
-            transparent 4.5px
-        ),
-        repeating-linear-gradient(
-            90deg,
-            transparent 0 9px,
-            #171017 9px 11px,
-            transparent 11px 20px
-        );
-
-    background-size:
-        20px 20px,
-        20px 20px,
-        20px 20px;
-
-    background-position:
-        0 0,
-        0 0,
-        0 7px;
-
-    background-repeat: repeat-x;
-
-    pointer-events: none;
-    z-index: 2;
-}
-
-/* Top lace */
-
-.hero::before,
 .content-section::before {
-    top: 0;
+    content: "❦  ✧  ❦";
 
-    border-bottom: 1px solid #604360;
+    display: block;
 
-    box-shadow: 0 3px 8px #00000088;
+    color: var(--plum-light);
+
+    font-size: 24px;
+    letter-spacing: 10px;
+
+    margin-bottom: 22px;
 }
 
-/* Bottom lace */
-
-.hero::after,
 .content-section::after {
-    bottom: 0;
+    content: "❧";
 
-    transform: rotate(180deg);
+    display: block;
 
-    border-bottom: 1px solid #604360;
+    color: var(--plum-light);
 
-    box-shadow: 0 3px 8px #00000088;
+    font-size: 25px;
+
+    margin-top: 25px;
 }
-
-
-/* ==========================================
-   12. SECTION TYPOGRAPHY
-========================================== */
 
 .content-section h2 {
     font-family: 'IM Fell English', serif;
@@ -448,7 +414,7 @@ main {
 
 
 /* ==========================================
-   13. FOOTER
+   11. FOOTER
 ========================================== */
 
 footer {
@@ -477,7 +443,7 @@ footer p + p {
 
 
 /* ==========================================
-   14. TEXT SELECTION
+   12. TEXT SELECTION
 ========================================== */
 
 ::selection {
@@ -487,7 +453,7 @@ footer p + p {
 
 
 /* ==========================================
-   15. MOBILE RESPONSIVENESS
+   13. MOBILE RESPONSIVENESS
 ========================================== */
 
 @media (max-width: 700px) {
@@ -531,14 +497,14 @@ footer p + p {
 
     .hero {
         min-height: 550px;
-        padding: 60px 20px;
+        padding: 55px 20px;
     }
 
     .portrait img {
-        width: 320px;
+        width: 180px;
     }
 
     .content-section {
-        padding: 85px 20px;
+        padding: 45px 20px;
     }
 }
