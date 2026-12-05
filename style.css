@@ -338,3 +338,26 @@ footer p + p {
         padding: 35px 20px;
     }
 }
+/* VICTORIAN ORNAMENTS */
+
+.content-section {
+    position: relative;
+}
+
+.content-section::before,
+.content-section::after {
+    content: "❦";
+    display: block;
+    color: #777777;
+    font-size: 24px;
+    margin: 12px auto;
+}
+
+.hero-content::after {
+    content: "❧  ✧  ❧";
+    display: block;
+    font-size: 25px;
+    letter-spacing: 10px;
+    color: #555555;
+    margin-top: 35px;
+}
