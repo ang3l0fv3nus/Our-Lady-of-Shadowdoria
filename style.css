@@ -356,6 +356,20 @@ footer p + p {
 .hero-content::after {
     content: "❧  ✧  ❧";
     display: block;
+   /* LUCILLE'S PORTRAIT */
+
+.portrait {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.portrait img {
+    width: 220px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
     font-size: 25px;
     letter-spacing: 10px;
     color: #555555;
