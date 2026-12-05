@@ -1,8 +1,10 @@
 
-/* =================================
+/* =========================================
    OUR LADY OF SHADOWDORIA
-   Gothic Victorian Archive
-================================= */
+   Gothic Victorian Character Archive
+========================================= */
+
+/* IMPORTED FONTS */
 
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=IM+Fell+English&display=swap');
 
@@ -27,12 +29,11 @@ body {
 
     color: #171717;
     font-family: 'Cormorant Garamond', serif;
-
     padding: 20px;
 }
 
 
-/* MAIN WEBSITE FRAME */
+/* OUTER DECORATIVE FRAME */
 
 body::before {
     content: "";
@@ -45,21 +46,19 @@ body::before {
 }
 
 
-/* NAVIGATION / SIDEBAR */
+/* SIDEBAR NAVIGATION */
 
 header {
     position: fixed;
     top: 35px;
     left: 35px;
     bottom: 35px;
-
     width: 190px;
 
     background: #080808;
     border: 1px solid #777777;
 
     padding: 30px 18px;
-
     z-index: 10;
 }
 
@@ -74,6 +73,7 @@ header {
     color: #eeeeee;
     font-family: 'IM Fell English', serif;
     font-size: 23px;
+    font-weight: 400;
     text-align: center;
     letter-spacing: 2px;
 }
@@ -92,8 +92,6 @@ header {
 
 .navbar a {
     display: block;
-    text-decoration: none;
-
     background: #eeeeee;
     color: #111111;
 
@@ -106,6 +104,7 @@ header {
     font-size: 17px;
     font-weight: 600;
 
+    text-decoration: none;
     transition: 0.3s ease;
 }
 
@@ -117,7 +116,7 @@ header {
 }
 
 
-/* MAIN CONTENT */
+/* MAIN CONTENT AREA */
 
 main {
     margin-left: 210px;
@@ -125,7 +124,7 @@ main {
 }
 
 
-/* HOMEPAGE */
+/* HOMEPAGE / HERO */
 
 .hero {
     min-height: 520px;
@@ -148,15 +147,11 @@ main {
     justify-content: center;
 
     text-align: center;
-
     padding: 40px 20px;
 
     position: relative;
     overflow: hidden;
 }
-
-
-/* ORNAMENTAL FRAME */
 
 .hero::before {
     content: "✧  ❦  ✧";
@@ -177,7 +172,7 @@ main {
 }
 
 
-/* SMALL SUBTITLE */
+/* SUBTITLE */
 
 .subtitle {
     font-family: 'IM Fell English', serif;
@@ -192,10 +187,8 @@ main {
 .hero h1 {
     font-family: 'IM Fell English', serif;
     font-size: clamp(30px, 5vw, 58px);
-
     font-weight: 400;
     letter-spacing: 3px;
-
     line-height: 1.2;
 }
 
@@ -214,7 +207,7 @@ main {
 }
 
 
-/* ENTER BUTTON */
+/* ENTRANCE BUTTON */
 
 .enter-button {
     display: inline-block;
@@ -252,7 +245,6 @@ main {
     padding: 50px 35px;
 
     border: 4px double #222222;
-
     min-height: 300px;
 
     text-align: center;
@@ -261,6 +253,7 @@ main {
 .content-section h2 {
     font-family: 'IM Fell English', serif;
     font-size: 35px;
+    font-weight: 400;
     margin-bottom: 20px;
 }
 
@@ -281,12 +274,21 @@ footer {
 
     font-family: 'IM Fell English', serif;
     letter-spacing: 3px;
+    font-size: 13px;
 }
 
 footer p + p {
     margin-top: 10px;
     font-size: 13px;
     color: #999999;
+}
+
+
+/* TEXT SELECTION */
+
+::selection {
+    background: #777777;
+    color: #ffffff;
 }
 
 
@@ -335,31 +337,4 @@ footer p + p {
     .content-section {
         padding: 35px 20px;
     }
-}
-/* IMPORTED FONTS */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IM+Fell+English&display=swap');
-
-/* GENERAL STYLING */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background-color: #111010;
-    color: #d6d0c8;
-    font-family: 'Cormorant Garamond', serif;
-}
-
-/* SELECTION */
-::selection {
-    background: #77706a;
-    color: #ffffff;
-}
-
-/* LINKS */
-a {
-    color: inherit;
-    text-decoration: none;
 }
