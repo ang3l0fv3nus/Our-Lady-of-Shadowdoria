@@ -1,0 +1,338 @@
+
+/* =================================
+   OUR LADY OF SHADOWDORIA
+   Gothic Victorian Archive
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=IM+Fell+English&display=swap');
+
+
+/* GENERAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111111;
+    background-image:
+        radial-gradient(#444444 0.7px, transparent 0.7px);
+    background-size: 8px 8px;
+
+    color: #171717;
+    font-family: 'Cormorant Garamond', serif;
+
+    padding: 20px;
+}
+
+
+/* MAIN WEBSITE FRAME */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 8px;
+    border: 1px solid #777777;
+    border-radius: 28px;
+    pointer-events: none;
+    z-index: 100;
+}
+
+
+/* NAVIGATION / SIDEBAR */
+
+header {
+    position: fixed;
+    top: 35px;
+    left: 35px;
+    bottom: 35px;
+
+    width: 190px;
+
+    background: #080808;
+    border: 1px solid #777777;
+
+    padding: 30px 18px;
+
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+.navbar h2 {
+    color: #eeeeee;
+    font-family: 'IM Fell English', serif;
+    font-size: 23px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    width: 100%;
+}
+
+.navbar ul li {
+    width: 100%;
+}
+
+.navbar a {
+    display: block;
+    text-decoration: none;
+
+    background: #eeeeee;
+    color: #111111;
+
+    border: 2px solid #777777;
+    border-radius: 30px;
+
+    padding: 9px;
+    text-align: center;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    background: #222222;
+    color: #ffffff;
+    border-color: #eeeeee;
+    letter-spacing: 2px;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    margin-left: 210px;
+    padding: 15px 25px;
+}
+
+
+/* HOMEPAGE */
+
+.hero {
+    min-height: 520px;
+
+    background-color: #eeeeee;
+
+    background-image:
+        repeating-linear-gradient(
+            90deg,
+            #eeeeee,
+            #eeeeee 13px,
+            #dedede 14px,
+            #eeeeee 18px
+        );
+
+    border: 5px double #222222;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* ORNAMENTAL FRAME */
+
+.hero::before {
+    content: "✧  ❦  ✧";
+    position: absolute;
+    top: 15px;
+    left: 0;
+    right: 0;
+
+    color: #222222;
+    font-size: 25px;
+    letter-spacing: 12px;
+}
+
+.hero-content {
+    max-width: 700px;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* SMALL SUBTITLE */
+
+.subtitle {
+    font-family: 'IM Fell English', serif;
+    font-size: 13px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+
+/* MAIN TITLE */
+
+.hero h1 {
+    font-family: 'IM Fell English', serif;
+    font-size: clamp(30px, 5vw, 58px);
+
+    font-weight: 400;
+    letter-spacing: 3px;
+
+    line-height: 1.2;
+}
+
+
+/* CHARACTER QUOTE */
+
+.quote {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(24px, 3vw, 34px);
+
+    margin: 30px auto;
+    max-width: 500px;
+
+    color: #333333;
+    line-height: 1.5;
+}
+
+
+/* ENTER BUTTON */
+
+.enter-button {
+    display: inline-block;
+
+    margin-top: 15px;
+    padding: 12px 30px;
+
+    background: #111111;
+    color: #eeeeee;
+
+    border: 2px solid #777777;
+
+    text-decoration: none;
+    font-family: 'IM Fell English', serif;
+
+    font-size: 15px;
+    letter-spacing: 3px;
+
+    transition: 0.3s ease;
+}
+
+.enter-button:hover {
+    background: #eeeeee;
+    color: #111111;
+    border-color: #111111;
+}
+
+
+/* CONTENT SECTIONS */
+
+.content-section {
+    background-color: #eeeeee;
+
+    margin-top: 25px;
+    padding: 50px 35px;
+
+    border: 4px double #222222;
+
+    min-height: 300px;
+
+    text-align: center;
+}
+
+.content-section h2 {
+    font-family: 'IM Fell English', serif;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.content-section p {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+
+/* FOOTER */
+
+footer {
+    margin-top: 25px;
+    padding: 25px;
+
+    color: #eeeeee;
+    text-align: center;
+
+    font-family: 'IM Fell English', serif;
+    letter-spacing: 3px;
+}
+
+footer p + p {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #999999;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 12px;
+    }
+
+    header {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .navbar {
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar ul li {
+        width: auto;
+    }
+
+    .navbar a {
+        padding: 8px 14px;
+    }
+
+    main {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .content-section {
+        padding: 35px 20px;
+    }
+}
