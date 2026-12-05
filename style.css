@@ -53,14 +53,17 @@ body::before {
     position: fixed;
     inset: 0;
 
-    background-image: url("LaceBoard.webp");
-    background-repeat: repeat;
-    background-size: 180px auto;
+    background-image:
+        url("LaceBoard.webp"),
+        url("LaceBoard.webp");
+
+    background-repeat: repeat-y, repeat-y;
+    background-position: left top, right top;
+    background-size: 100px auto, 100px auto;
 
     pointer-events: none;
     z-index: 100;
 }
-
 /* ==========================================
    03. SIDEBAR NAVIGATION
 ========================================== */
